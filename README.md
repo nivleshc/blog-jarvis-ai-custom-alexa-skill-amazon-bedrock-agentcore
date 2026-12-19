@@ -323,3 +323,7 @@ This removes every AWS resource this project created (Lambda, DynamoDB tables, S
 | Every request gets "you don't have access yet" | Expected until you approve your own user ID | Repeat Step 15 |
 | No CloudWatch alarm emails arrive | SNS subscription not confirmed | Repeat Step 12 |
 | `AccessDeniedException` on the first real question | Bedrock model access not enabled in your region | Repeat Step 6 |
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE). You are welcome to use, modify and distribute the code in accordance with the licence terms.
